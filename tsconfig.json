@@ -1,17 +1,14 @@
 {
   "compilerOptions": {
     "target": "esnext",
-    "module": "esnext",
+    "module": "nodenext",
+    "allowImportingTsExtensions": true,
     "strict": true,
     "noEmit": true,
     "erasableSyntaxOnly": true,
     "noUncheckedIndexedAccess": true,
-    "baseUrl": ".",
-    "paths": {
-      "@app/*": ["src/app/*"]
-    },
-    "outDir": "dist",
-    "esModuleInterop": true
+    "verbatimModuleSyntax": true,
+    "types": ["node"]
   },
   "include": ["src"],
   "exclude": ["node_modules", "dist"]
